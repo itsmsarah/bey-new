@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "beystop",
+    "slug": "beystop",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "package": "com.itsmsarah.beystop"
+    },
+    "web": {},
+    "extra": {
+      "eas": {
+        "projectId": "c9342e36-7f5f-4bd2-a0d9-b4036cd1550b"
+      }
+    }
+  }
+}
